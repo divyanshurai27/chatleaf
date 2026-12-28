@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notes</title>
+<link rel="stylesheet" href="notes.css">
+<style id="page"></style>
+</head>
+<body>
+<header class="bar">
+  <button id="all" type="button">Select all</button>
+  <button id="none" type="button">Select none</button>
+  <label><input type="checkbox" id="showIndex" checked> Index</label>
+  <label><input type="checkbox" id="showPrompts" checked> Full prompts</label>
+  <label>Size <select id="size">
+    <option value="normal">Normal</option>
+    <option value="compact" selected>Compact</option>
+    <option value="mini">Extra compact</option>
+  </select></label>
+  <span id="count" aria-live="polite"></span>
+  <button id="save" class="primary" type="button">Save as PDF</button>
+</header>
+<p id="warn" class="warn" hidden></p>
+<main>
+  <h1 id="title" contenteditable="plaintext-only" spellcheck="false"></h1>
+  <p id="date"></p>
+  <nav id="index"><h2>Index</h2><ol></ol></nav>
+  <div id="sections"></div>
+</main>
+<script src="notes.js"></script>
+</body>
+</html>

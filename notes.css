@@ -1,0 +1,97 @@
+:root { --ink:#20262b; --soft:#5d6870; --line:#d9dfe2; --accent:#1f5f4a; --tint:#eef5f2; }
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; background:#e9edee; color:var(--ink);
+  font:16px/1.6 "Segoe UI","Nirmala UI",system-ui,"Segoe UI Emoji",sans-serif }
+.bar { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:10px 14px; align-items:center;
+  padding:10px 20px; background:#fff; border-bottom:1px solid var(--line); font-size:14px }
+.bar button { font:inherit; padding:6px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; color:inherit; cursor:pointer }
+.bar .primary { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:600 }
+.bar select { font:inherit; padding:5px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; color:inherit }
+.bar button:disabled { opacity:.5; cursor:default }
+#count { margin-left:auto; color:var(--soft) }
+.warn { max-width:820px; margin:16px auto 0; padding:10px 16px; background:#fff3d6; border:1px solid #e5c46e; border-radius:6px }
+main { max-width:820px; margin:20px auto 60px; padding:48px 56px; background:#fff; box-shadow:0 1px 6px #0002 }
+#title { margin:0; font-size:30px; line-height:1.25; color:var(--accent) }
+#date { margin:4px 0 28px; color:var(--soft); font-size:14px }
+#index { margin-bottom:36px; padding:16px 22px; background:var(--tint); border-radius:8px }
+#index h2 { margin:0 0 6px; font-size:16px }
+#index ol { margin:0; padding-left:26px }
+#index a { color:inherit; text-decoration:none }
+section { margin-top:36px; padding-top:22px; border-top:1px solid var(--line) }
+section > h2 { display:flex; gap:8px; align-items:baseline; margin:0 0 12px; font-size:21px; line-height:1.35; color:var(--accent) }
+section > h2 .text { flex:1; min-width:0; overflow-wrap:anywhere }
+.pick { width:17px; height:17px; accent-color:var(--accent); flex:none; align-self:center }
+.off > :not(h2) { display:none }
+.off > h2 { opacity:.5 }
+.prompt { margin:0 0 16px; padding:10px 16px; background:var(--tint); border-radius:6px; font-size:14.5px; white-space:pre-wrap; overflow-wrap:anywhere }
+.no-prompts .prompt { display:none }
+.answer { overflow-wrap:anywhere }
+.answer h1 { font-size:20px } .answer h2 { font-size:18.5px } .answer h3 { font-size:17px }
+.answer h4,.answer h5,.answer h6 { font-size:16px }
+.answer :is(h1,h2,h3,h4,h5,h6) { margin:22px 0 8px; line-height:1.35 }
+.answer p { margin:0 0 12px }
+.answer :is(ul,ol) { margin:0 0 12px; padding-left:26px }
+.answer li > p { margin-bottom:4px }
+.answer blockquote { margin:0 0 12px; padding:2px 16px; background:var(--tint); color:#3f4a51 }
+.answer hr { border:0; border-top:1px solid var(--line); margin:20px 0 }
+.answer a { color:#1a5fa8 }
+.answer table { width:100%; margin:4px 0 16px; border-collapse:collapse; font-size:14.5px }
+.answer :is(th,td) { padding:7px 10px; border:1px solid var(--line); vertical-align:top }
+.answer :is(th,td) > :last-child { margin-bottom:0 }
+.answer th { background:var(--tint); text-align:left }
+.answer th[align=right],.answer td[align=right] { text-align:right }
+.answer th[align=center],.answer td[align=center] { text-align:center }
+code { font-family:Consolas,"Cascadia Mono",monospace; font-size:.9em; background:#f0f2f3; padding:1px 5px; border-radius:4px }
+pre { margin:0 0 16px; padding:12px 16px; background:#f6f8f9; border:1px solid var(--line); border-radius:6px; white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.45 }
+pre code { padding:0; background:none; font-size:13.5px }
+pre[data-lang]::before { content:attr(data-lang); display:block; margin-bottom:6px; color:var(--soft); font-size:12px }
+img { display:block; max-width:100%; max-height:20cm; margin:8px 0 14px; border-radius:6px }
+.math-block { margin:12px 0 16px }
+math { font-size:1.08em }
+.hljs-comment,.hljs-quote { color:#66737b; font-style:italic }
+.hljs-keyword,.hljs-selector-tag,.hljs-literal,.hljs-type { color:#a3266f }
+.hljs-string,.hljs-regexp,.hljs-attr { color:#1b6e3c }
+.hljs-number,.hljs-built_in,.hljs-symbol { color:#a04a00 }
+.hljs-title,.hljs-section,.hljs-name { color:#2450a4 }
+
+@page { size:A4; margin:17mm 16mm 18mm;
+  @top-left { content:"" } @top-center { content:"" } @top-right { content:"" } @bottom-left { content:"" } @bottom-right { content:"" }
+  @bottom-center { content:counter(page) " / " counter(pages); font:9pt "Segoe UI",sans-serif; color:#5d6870 } }
+@media print {
+  * { -webkit-print-color-adjust:exact; print-color-adjust:exact }
+  body { background:none; font-size:11pt }
+  .bar,.warn,.pick,.off { display:none !important }
+  main { max-width:none; margin:0; padding:0; box-shadow:none }
+  h1,h2,h3,h4,h5,h6 { break-after:avoid }
+  tr,img,.math-block { break-inside:avoid }
+  thead { display:table-header-group }
+  p,li { orphans:2; widows:2 }
+}
+
+/* Compact sizes: same content, less space. Applies on screen too, so the preview is honest. */
+body[data-size=compact] { --fs:9.5pt; --lh:1.42; --gap:6px; --cell:3px 7px; --imgw:62%; --imgh:7.5cm }
+body[data-size=mini] { --fs:8.5pt; --lh:1.34; --gap:4px; --cell:2px 6px; --imgw:48%; --imgh:5.6cm }
+body:is([data-size=compact],[data-size=mini]) {
+  & main { font-size:var(--fs); line-height:var(--lh) }
+  & #title { font-size:2em } & #date { margin-bottom:12px; font-size:.95em }
+  & #index { margin-bottom:16px; padding:8px 14px } & #index h2 { font-size:1.15em; margin-bottom:2px }
+  & section { margin-top:16px; padding-top:10px }
+  & section > h2 { font-size:1.5em; margin-bottom:6px }
+  & .prompt { font-size:.95em; padding:5px 10px; margin-bottom:8px }
+  & .answer h1 { font-size:1.35em } & .answer h2 { font-size:1.25em } & .answer h3 { font-size:1.15em }
+  & .answer :is(h4,h5,h6) { font-size:1.05em }
+  & .answer :is(h1,h2,h3,h4,h5,h6) { margin:calc(var(--gap)*1.8) 0 calc(var(--gap)*.6); line-height:1.3 }
+  & .answer :is(p,ul,ol,blockquote) { margin-bottom:var(--gap) }
+  & .answer li > p { margin-bottom:1px }
+  & .answer :is(ul,ol) { padding-left:20px }
+  & .answer hr { margin:calc(var(--gap)*1.5) 0 }
+  & .answer table { font-size:.95em; width:auto; min-width:45%; margin:2px 0 calc(var(--gap)*1.4) }
+  & .answer :is(th,td) { padding:var(--cell) }
+  & .answer :is(th,td) > :last-child { margin-bottom:0 }
+  & pre { padding:6px 10px; margin-bottom:calc(var(--gap)*1.3); line-height:1.32 }
+  & pre code { font-size:.92em } & pre[data-lang]::before { margin-bottom:2px; font-size:.85em }
+  & img { max-width:var(--imgw); max-height:var(--imgh); margin:4px 0 var(--gap) }
+  & .math-block { margin:var(--gap) 0 }
+}
+body[data-size=mini] .options { display:flex; flex-wrap:wrap; gap:0 18px; margin-bottom:var(--gap) }
