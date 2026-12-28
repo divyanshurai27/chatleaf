@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Make Notes for ChatGPT",
-  "version": "1.4.1",
+  "name": "ChatLeaf – ChatGPT to PDF Notes",
+  "version": "1.5.0",
   "description": "Turn a whole ChatGPT chat into clean, compact PDF notes with an index. Runs on your computer.",
   "minimum_chrome_version": "131",
   "permissions": [
@@ -18,7 +18,7 @@
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "Make Notes",
+    "default_title": "ChatLeaf: Make Notes",
     "default_icon": {
       "16": "icons/16.png",
       "48": "icons/48.png",

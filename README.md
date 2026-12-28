@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Make Notes for ChatGPT: turn a whole chat into clean PDF notes" width="100%">
+  <img src="docs/banner.png" alt="ChatLeaf: turn a whole chat into clean PDF notes" width="100%">
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
   <a href="https://github.com/divyanshurai27/make-notes-for-chatgpt/issues">Report a problem</a>
 </p>
 
-You asked ChatGPT to teach you a topic, and now the best explanation is buried in a chat you have to scroll through. This browser extension turns that chat into notes you can revise from, print and keep.
+You asked ChatGPT to teach you a topic, and now the best explanation is buried in a chat you have to scroll through. **ChatLeaf** is a browser extension that turns that chat into notes you can revise from, print and keep.
 
 ![Notes made from a chat, with an index, code, a formula and a table](docs/notes.png)
 

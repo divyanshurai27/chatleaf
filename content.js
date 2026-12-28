@@ -592,7 +592,7 @@
     }
     const path = location.pathname.split("/").map((p) => (p.length > 12 ? "ID" : p)).join("/");
     return [
-      `Make Notes ${chrome.runtime.getManifest().version}`,
+      `ChatLeaf ${chrome.runtime.getManifest().version}`,
       `path: ${path}`,
       `main: ${!!document.querySelector("main")}, elements: ${els.length}, text: ${root.textContent.length}, iframes: ${document.querySelectorAll("iframe").length}`,
       ...Object.entries(SEL).map(([k, v]) => `${k}: ${document.querySelectorAll(v).length}`),
@@ -666,7 +666,7 @@
       });
       await chrome.runtime.sendMessage({ type: "open-notes" });
     } catch (e) {
-      console.error("[Make Notes]", e);
+      console.error("[ChatLeaf]", e);
       alert("Could not make notes: " + e.message + "\nRefresh the page and try again.");
     } finally {
       busy = false;
