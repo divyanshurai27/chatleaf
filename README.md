@@ -1,41 +1,81 @@
-# Make Notes for ChatGPT
+<p align="center">
+  <img src="docs/banner.png" alt="Make Notes for ChatGPT: turn a whole chat into clean PDF notes" width="100%">
+</p>
 
-A Chrome and Edge extension that turns a whole ChatGPT chat into clean PDF notes.
+<p align="center">
+  <img src="https://img.shields.io/github/manifest-json/v/divyanshurai27/make-notes-for-chatgpt?color=1f5f4a&label=version" alt="Version">
+  <img src="https://img.shields.io/badge/Chrome%20%26%20Edge-131%2B-1f5f4a" alt="Chrome and Edge 131 or later">
+  <img src="https://img.shields.io/badge/Manifest-V3-1f5f4a" alt="Manifest V3">
+  <img src="https://img.shields.io/badge/tracking-none-1f5f4a" alt="No tracking">
+</p>
 
-- Reads the full chat, including long ones that load as you scroll
-- Each prompt becomes a heading, with an index at the top
-- Keeps tables, code, formulas and images
-- Untick what you don't need, and edit the title and headings
-- Three sizes: Normal, Compact and Extra compact, all with the same text
+<p align="center">
+  <b><a href="https://github.com/divyanshurai27/make-notes-for-chatgpt/archive/refs/heads/main.zip">⬇ Download</a></b> ·
+  <a href="#install">Install</a> ·
+  <a href="#use">Use</a> ·
+  <a href="#privacy">Privacy</a> ·
+  <a href="https://github.com/divyanshurai27/make-notes-for-chatgpt/issues">Report a problem</a>
+</p>
+
+You asked ChatGPT to teach you a topic, and now the best explanation is buried in a chat you have to scroll through. This browser extension turns that chat into notes you can revise from, print and keep.
+
+![Notes made from a chat, with an index, code, a formula and a table](docs/notes.png)
+
+## What you get
+
+| | |
+|---|---|
+| 📖 **The whole chat** | Long chats too. It scrolls through the page and collects every message. |
+| 🗂️ **An index** | Each prompt becomes a heading. Asked "next chapter" ten times? The headings come from the answers instead. |
+| 🧮 **Formatting kept** | Tables, code with colours, formulas, lists and images. |
+| ✂️ **Only what matters** | Untick the "thanks!" messages. Click the title or a heading to rename it. |
+| 📄 **Fewer pages** | Three sizes, with the same text in each. |
+| 🔒 **No server** | The notes are made in your browser. |
+
+### Same text, half the pages
+
+<img src="docs/sizes.png" alt="Pages for one long chat: Normal 160, Compact 99, Extra compact 78" width="640">
+
+Measured on one long study chat with 36 images. Your numbers will vary.
 
 ## Install
 
-1. On this page press **Code**, then **Download ZIP**, and unzip it.
-2. Open `chrome://extensions` (in Edge, `edge://extensions`).
-3. Turn on **Developer mode**.
-4. Press **Load unpacked** and choose the unzipped folder that contains `manifest.json`.
+It is not on the Chrome Web Store yet, so you add it by hand. It takes about a minute.
 
-Keep the folder: the extension runs from it.
+1. **[Download the ZIP](https://github.com/divyanshurai27/make-notes-for-chatgpt/archive/refs/heads/main.zip)** and unzip it.
+2. Open `chrome://extensions`. In Edge, open `edge://extensions`.
+3. Turn on **Developer mode**.
+4. Press **Load unpacked** and choose the folder that contains `manifest.json`.
+
+> [!IMPORTANT]
+> Keep that folder where it is. The extension runs from it.
+
+**To update:** download the ZIP again, replace the files in the folder, and press the reload icon on the extension's card.
 
 ## Use
 
-1. Open a chat on [chatgpt.com](https://chatgpt.com). If the page was already open, refresh it.
-2. Press **Make Notes** at the bottom right, and keep the tab open while it scrolls.
-3. In the notes tab, choose what to keep and pick a size.
+1. Open a chat on [chatgpt.com](https://chatgpt.com). If the page was already open, refresh it once.
+2. Press **Make Notes** at the bottom right. Keep the tab open while it scrolls.
+3. In the notes tab, untick what you don't need and pick a size.
 4. Press **Save as PDF**, then choose **Save as PDF** as the destination.
 
-It works on the ChatGPT website, not inside the desktop app. Your desktop chats appear on the website when you sign in with the same account.
+> [!TIP]
+> Using the ChatGPT desktop app? Sign in to chatgpt.com with the same account and your chats will be there.
 
 ## Privacy
 
-- No server, account or tracking. Your chat is not uploaded anywhere by this extension.
-- The most recent notes are kept in the browser's extension storage, and replaced the next time you press Make Notes.
-- Images in a chat are downloaded from where they are hosted, so that they can be put in the notes.
+- There is no server, account or tracking, and the extension does not upload your chat.
+- Your latest notes stay in the browser's extension storage until you make new ones.
+- Images in a chat are downloaded from the sites that host them, so they can go in the notes.
 
-## Limits
+## Good to know
 
 - Canvas documents and the contents of attached files are not included.
-- ChatGPT changes its page from time to time, which can break this extension. If messages are missing, press **Copy report** and open an issue with it. The report holds the page structure, not your chat text.
 - Check the PDF against the chat before you rely on it.
+- ChatGPT changes its page from time to time, and that can break this extension. If messages are missing, press **Copy report** in the yellow bar and paste it into a [new issue](https://github.com/divyanshurai27/make-notes-for-chatgpt/issues/new). The report describes the page structure and leaves out your chat text.
 
-This is an independent project. It is not made or endorsed by OpenAI.
+## Help out
+
+Found a bug or have an idea? [Open an issue](https://github.com/divyanshurai27/make-notes-for-chatgpt/issues). If the notes helped you study, a ⭐ helps other students find this.
+
+<sub>An independent project, not made or endorsed by OpenAI.</sub>
