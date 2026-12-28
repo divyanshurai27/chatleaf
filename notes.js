@@ -155,6 +155,12 @@ $("size").onchange = () => {
   chrome.storage.local.set({ size: $("size").value });
 };
 document.addEventListener("input", refresh);
+$("support").onclick = () => $("supportBox").showModal();
+$("supportClose").onclick = () => $("supportBox").close();
+$("supportCopy").onclick = async () => {
+  await navigator.clipboard.writeText("flashever80@okaxis");
+  $("supportCopy").textContent = "Copied";
+};
 const setAll = (v) => {
   document.querySelectorAll(".pick").forEach((p) => (p.checked = v));
   refresh();

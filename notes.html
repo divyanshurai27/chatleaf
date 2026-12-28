@@ -20,6 +20,7 @@
     <option value="mini">Extra compact</option>
   </select></label>
   <span id="count" aria-live="polite"></span>
+  <button id="support" type="button">☕ Support</button>
   <button id="save" class="primary" type="button">Save as PDF</button>
 </header>
 <p id="warn" class="warn" hidden></p>
@@ -29,6 +30,14 @@
   <nav id="index"><h2>Index</h2><ol></ol></nav>
   <div id="sections"></div>
 </main>
+<dialog id="supportBox" aria-labelledby="supportTitle">
+  <h2 id="supportTitle">Support ChatLeaf</h2>
+  <p>ChatLeaf is free. If it saved you time, you can send any amount by UPI.</p>
+  <img src="docs/support-qr.png" width="240" height="240" alt="UPI QR code for flashever80@okaxis">
+  <p>Scan with any UPI app, or pay to<br><b>flashever80@okaxis</b></p>
+  <button id="supportCopy" type="button">Copy UPI ID</button>
+  <button id="supportClose" type="button">Close</button>
+</dialog>
 <script src="notes.js"></script>
 </body>
 </html>

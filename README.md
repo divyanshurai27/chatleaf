@@ -14,6 +14,7 @@
   <a href="#install">Install</a> ·
   <a href="#use">Use</a> ·
   <a href="#privacy">Privacy</a> ·
+  <a href="#support-chatleaf">Support</a> ·
   <a href="https://github.com/divyanshurai27/chatleaf/issues">Report a problem</a>
 </p>
 
@@ -77,5 +78,13 @@ It is not on the Chrome Web Store yet, so you add it by hand. It takes about a m
 ## Help out
 
 Found a bug or have an idea? [Open an issue](https://github.com/divyanshurai27/chatleaf/issues). If the notes helped you study, a ⭐ helps other students find this.
+
+## Support ChatLeaf
+
+ChatLeaf is free. If it saved you time before an exam or an interview, you can send any amount by UPI. ☕
+
+<img src="docs/support-qr.png" alt="UPI QR code for flashever80@okaxis" width="220">
+
+Scan with any UPI app, or pay to `flashever80@okaxis`.
 
 <sub>An independent project, not made or endorsed by OpenAI.</sub>
