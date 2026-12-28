@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/Chrome%20%26%20Edge-131%2B-1f5f4a" alt="Chrome and Edge 131 or later">
   <img src="https://img.shields.io/badge/Manifest-V3-1f5f4a" alt="Manifest V3">
   <img src="https://img.shields.io/badge/tracking-none-1f5f4a" alt="No tracking">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1f5f4a" alt="MIT License"></a>
 </p>
 
 <p align="center">
@@ -86,5 +87,9 @@ ChatLeaf is free. If it saved you time before an exam or an interview, you can s
 <img src="docs/support-qr.png" alt="UPI QR code for flashever80@okaxis" width="220">
 
 Scan with any UPI app, or pay to `flashever80@okaxis`.
+
+## License
+
+The code is under the [MIT License](LICENSE). The ChatLeaf name, logo and UPI details are not part of that license: if you publish your own version, please use your own.
 
 <sub>An independent project, not made or endorsed by OpenAI.</sub>
